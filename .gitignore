@@ -3,7 +3,7 @@
 
 # next build
 /.next
-/out
+
 
 # environment files
 .env
